@@ -1,0 +1,7 @@
+<odoo>
+    <data>
+        <record id="group_sale_approver" model="res.groups">
+            <field name="name">Sales Approvers</field>
+        </record>
+    </data>
+</odoo>
